@@ -21,6 +21,30 @@ Roles and Responsibilities :
 ![Booking page](https://github.com/Jaswitha-20/44643Sec04Team08Spring2024FinalProject/assets/120734922/456f51c8-a976-4ff9-a790-8bd244bc4c43)
 ![Booking confirm Page](https://github.com/Jaswitha-20/44643Sec04Team08Spring2024FinalProject/assets/120734922/d4e07ca5-adfd-4def-874e-a8c974fe726f)
 
+Navigation among Screens:
+This app basically acts as a third party between users and event organizer teams.
+1. Login:
+   When the user clicks on the “Get Started” button it will direct you to screen 2 which is the login page. If it's an existing user, you can just 
+   login. If not, create an account using sign up.
+
+2. Type of Event Selection:
+   After login, you can see the Screen 3 which displays multiple types of events according to your choice.
+
+3. Type of Decor and event organizer Selection:
+   After clicking on the event gesture, it will direct you to screen 4 which shows multiple event decors. You can filter out according to your choice or  
+   simply choose from displayed options and you can scroll down.
+
+4. Organizer details:
+   After selecting the decor, the event organizer details will be displayed on screen 5. In which you can see the event organizer details.
+   In case you like the organizing team you can add it to your favorites.
+
+5. Booking:
+   After pressing the “Book Now” button, it will redirect to the booking page as shown in screen 6. After reviewing you can book the event with them.
+
+6. Booking Confirmation:
+   After clicking on the “Confirm Booking” button , your booking will be confirmed with the particular event organizing team and a confirmation mail 
+   will be sent to your registered email.
+
                         
 
 
