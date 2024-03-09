@@ -65,7 +65,7 @@ This app basically acts as a third party between users and event organizer teams
 ## Navigation 1
      Created navigation from Screen 1 to Screen 2 (When user clicked on the Get Started button it will navigate to Login page)
 
-============================================================================================
+================================================================================
 
 ## Modifications Screen 2 
      Added required labels and buttons in the page
