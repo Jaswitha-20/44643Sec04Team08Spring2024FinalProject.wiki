@@ -121,4 +121,26 @@ This app basically acts as a third party between users and event organizer teams
 ## Navigation 
      Integrated proper navigation between the screens along with the back flow for the application.
 
+##  User SignUp and Login
+     Implemented the functionality of saving user data into firebase
+     Implement the functionality for authenticating the User through firebase authentication
+     Implement the functionality for logging out the user from profile screen
 
+#### In Event Details Screen 
+
+      Added UI elements like collection view, labels, button
+      Created a view controller for this screen
+      Added animated gradient view
+      Added outlets and actions for the screens
+
+#### In Screen 5
+
+      Added UI elements like image view, labels, button
+      Created a view controller for this screen
+      Added animated gradient view
+      Added outlets and actions for the screens
+
+
+##  Data preparation and Image collection
+     Worked on collecting and preparing the data of events and event organizers
+     Worked on collecting and preparing the Images of all kinds of events by the event organizers
