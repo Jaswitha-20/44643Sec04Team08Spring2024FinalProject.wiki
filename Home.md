@@ -121,6 +121,11 @@ This app basically acts as a third party between users and event organizer teams
 ## Navigation 
      Integrated proper navigation between the screens along with the back flow for the application.
 
+##  Added Calendar feature
+     Added calendar feature in the app
+     Created a view controller for calendar 
+     Implemented the functionality of getting user permission and fetching all the events of user in the calendar
+
 ##  User SignUp and Login
      Implemented the functionality of saving user data into firebase
      Implement the functionality for authenticating the User through firebase authentication
